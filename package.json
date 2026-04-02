@@ -1,0 +1,1 @@
+{\n  "name": "mydriveease",\n  "version": "1.0.0",\n  "description": "A car rental website project",\n  "main": "index.html",\n  "scripts": {\n    "start": "lite-server"\n  },\n  "author": "supportdriveease-arch",\n  "license": "ISC"\n}
